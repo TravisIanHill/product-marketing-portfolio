@@ -1,6 +1,6 @@
 # Product Marketing Portfolio | Travis Hill
 
-**Turning complex B2B technology portfolios into clear, executable go-to-market systems that customers understand, sellers can use, and teams can measure and improve.**
+**Turning complex B2B technology portfolios into plans that customers understand, sellers can use, and teams can measure.**
 
 25+ years across B2B telecom, cloud, managed services and operations. My path runs from frontline sales and service operations, through building a business services organization, into product management, customer experience and senior product marketing. That range is the point: I see the whole system around a product, not just the launch.
 
@@ -28,7 +28,7 @@ More: [Operating principles](operating-principles.md) · [Full capability range]
 
 ## Roles I'm suited for
 
-Senior Product Marketing / Director PMM · GTM Strategy and Portfolio Marketing · Customer Experience and Customer Success · Business Transformation · AI-Enabled Marketing · Product and Strategic Operations
+Product and Product Operations · Go-to-Market and Portfolio Strategy · Customer Experience and Lifecycle · Sales and Business Operations · Business Transformation · Senior Product Marketing / Director PMM · AI-Enabled Marketing
 
 ## A note on evidence
 
